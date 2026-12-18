@@ -1,0 +1,35 @@
+/* legal pages (privacy, cookie, terms) – same fonts and palette as the shop */
+@font-face { font-family: 'General Sans'; src: url('../fonts/generalsans-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Switzer'; src: url('../fonts/switzer-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Switzer'; src: url('../fonts/switzer-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+:root { --ink: #2B1F22; --muted: #6E5A5E; --cream: #FFF8F5; --blush: #F7E3E1; --sand: #EBCFCB; --berry: #B4325E; --pad: clamp(18px, 4vw, 40px); }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.65 'Switzer', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow-wrap: anywhere; }
+a { color: var(--berry); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: -9999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 10px; z-index: 10; }
+.skip:focus { left: 8px; }
+.lg-hdr { border-bottom: 1px solid var(--sand); background: var(--cream); position: sticky; top: 0; z-index: 5; }
+.lg-hdr-in { max-width: 860px; margin: 0 auto; padding: 14px var(--pad); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.logo { display: inline-grid; justify-items: center; color: var(--ink); text-decoration: none; line-height: 1; }
+.logo-k { font: 600 24px/1 'General Sans', sans-serif; letter-spacing: -.02em; }
+.logo-s { font: 600 9px/1 'Switzer', sans-serif; letter-spacing: .32em; margin-top: 5px; margin-right: -.32em; }
+.lg-tools { display: flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 600; }
+.lg-tools a { color: var(--ink); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.lg-tools a[aria-current] { text-decoration: underline; text-decoration-color: var(--berry); text-decoration-thickness: 2px; }
+main { max-width: 860px; margin: 0 auto; padding: 32px var(--pad) 64px; }
+h1 { font: 600 clamp(30px, 6vw, 48px)/1 'General Sans', sans-serif; letter-spacing: -.03em; text-transform: uppercase; margin: 8px 0 12px; }
+h2 { font: 600 clamp(20px, 3.4vw, 26px)/1.15 'General Sans', sans-serif; letter-spacing: -.01em; margin: 36px 0 8px; }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+.upd { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+.note { background: var(--blush); border-radius: 16px; padding: 14px 18px; font-size: 15px; margin: 18px 0; }
+.ph { background: #FFE7A8; color: var(--ink); padding: 0 .3em; border-radius: 4px; font-weight: 600; }
+ul, ol { padding-left: 1.3em; }
+li { margin: 4px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; display: block; overflow-x: auto; }
+th, td { text-align: left; border-bottom: 1px solid var(--sand); padding: 8px 10px 8px 0; vertical-align: top; }
+.form { border: 1.5px dashed var(--sand); border-radius: 16px; padding: 14px 18px; background: #fff; }
+.lg-foot { border-top: 1px solid var(--sand); }
+.lg-foot-in { max-width: 860px; margin: 0 auto; padding: 22px var(--pad) 40px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.lg-foot-in a { color: var(--ink); }

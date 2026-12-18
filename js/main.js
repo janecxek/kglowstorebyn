@@ -202,7 +202,7 @@
       noRes: q => `Nessun risultato per “${q}”`, back: 'Indietro', home: 'Home',
       accDesc: 'Descrizione', accHow: 'Come si usa', accIngr: 'Ingredienti chiave', accShip: 'Spedizioni & resi', accOrig: 'Descrizione originale',
       whyH: 'Perché lo amerai', factFor: 'Ideale per', factTex: 'Texture', factSize: 'Formato', factStep: 'Step della routine', bundleWhy: 'Perché insieme:',
-      pdpSrc: 'Informazioni basate sulle schede ufficiali del brand e dei rivenditori.', heroTagB: 'In foto · MEDICUBE', heroAlt: 'Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen',
+      pdpSrc: 'Informazioni basate sulle schede ufficiali del brand e dei rivenditori.', heroTagB: 'In foto · MEDICUBE', heroAlt: 'Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen', altUgc1: 'Storia di una cliente con i prodotti e la borsa KGlow', altUgc2: 'Storia di una cliente: Prodotti top', altUgc3: 'Storia di una cliente con la borsa KGlow', altUgc4: 'Storia di una cliente con i prodotti KGlow', storyLink: 'Storia di una cliente su Instagram', qtyMinus: 'Diminuisci la quantità', qtyPlus: 'Aumenta la quantità', slides: 'Slide', filtersAria: 'Filtri', navMain: 'Principale', announceAria: 'Avvisi', menuAria: 'Menu', legalNav: 'Informazioni legali', footPrivacy: 'Privacy Policy', footCookie: 'Cookie Policy', footTerms: 'Termini e condizioni di vendita', hrefPrivacy: '/privacy', hrefCookie: '/cookie-policy', hrefTerms: '/termini-e-condizioni',
       reelsH: 'Guarda come le usiamo', reelsSub: 'I nostri reel, con l’audio. Tocca per guardarli qui.', reelBadge: 'Reel', reelPlay: c => `Guarda il reel: ${c}`, close: 'Chiudi',
       lbFail: 'Video non disponibile al momento', lbEndK: 'Nel video', lbReplay: 'Rivedi', lbShop: 'Scopri i prodotti', lbAdd: 'Aggiungi al carrello',
       phMsg: 'Qui arriverà il video di Nicole &amp; Noemi', phSub: 'Come si usa e che risultato dà, mostrato da noi.', phAsk: 'Chiedi a Nicole come si usa',
@@ -269,7 +269,7 @@
       noRes: q => `No results for “${q}”`, back: 'Back', home: 'Home',
       accDesc: 'Description', accHow: 'How to use', accIngr: 'Key ingredients', accShip: 'Shipping & returns', accOrig: 'Original description',
       whyH: 'Why you’ll love it', factFor: 'Ideal for', factTex: 'Texture', factSize: 'Size', factStep: 'Routine step', bundleWhy: 'Why together:',
-      pdpSrc: 'Information based on the official brand and retailer product sheets.', heroTagB: 'In the photo · MEDICUBE', heroAlt: 'Woman with glowing skin holding the Medicube PDRN pink collagen balm stick',
+      pdpSrc: 'Information based on the official brand and retailer product sheets.', heroTagB: 'In the photo · MEDICUBE', heroAlt: 'Woman with glowing skin holding the Medicube PDRN pink collagen balm stick', altUgc1: 'A customer’s story with the products and the KGlow bag', altUgc2: 'A customer’s story: “Top products”', altUgc3: 'A customer’s story with the KGlow bag', altUgc4: 'A customer’s story with KGlow products', storyLink: 'A customer’s story on Instagram', qtyMinus: 'Decrease quantity', qtyPlus: 'Increase quantity', slides: 'Slides', filtersAria: 'Filters', navMain: 'Main', announceAria: 'Announcements', menuAria: 'Menu', legalNav: 'Legal information', footPrivacy: 'Privacy Policy', footCookie: 'Cookie Policy', footTerms: 'Terms and conditions of sale', hrefPrivacy: '/en/privacy', hrefCookie: '/en/cookie-policy', hrefTerms: '/en/terms-of-sale',
       reelsH: 'See how we use them', reelsSub: 'Our reels, with sound. Tap to watch them here.', reelBadge: 'Reel', reelPlay: c => `Watch the reel: ${c}`, close: 'Close',
       lbFail: 'Video not available right now', lbEndK: 'In the video', lbReplay: 'Watch again', lbShop: 'Shop the products', lbAdd: 'Add to cart',
       phMsg: 'Nicole &amp; Noemi’s video is coming here', phSub: 'How to use it and what it does, shown by us.', phAsk: 'Ask Nicole how to use it',
@@ -469,6 +469,9 @@
     else { document.documentElement.classList.remove('is-locked'); window.scrollTo(0, lockY); if (lenis) { lenis.scrollTo(lockY, { immediate: true, force: true }); lenis.start(); } }
   };
 
+  /* intrinsic image sizes: width/height attributes stop layout shift */
+  const IMG_WH = {"img/hero-m.webp":[1200,1499],"img/hero-woman-2-m.webp":[1100,1215],"img/hero-woman-2.webp":[2400,1351],"img/hero-woman-3-m.webp":[1100,1215],"img/hero-woman-3.webp":[2400,1351],"img/hero-woman-4-m.webp":[1100,1215],"img/hero-woman-4.webp":[2400,1351],"img/hero-woman-m.webp":[1100,1215],"img/hero-woman.webp":[2400,1351],"img/hero.webp":[2400,1351],"img/ig-100.webp":[1000,1000],"img/ig-anua.webp":[1000,1778],"img/ig-hand-arencia.webp":[1000,1073],"img/ig-hand-cosrx.webp":[1000,1216],"img/ig-hand-cosrx2.webp":[1000,1179],"img/ig-hand-foam.webp":[1000,1034],"img/ig-hand-orange.webp":[1000,1091],"img/ig-hand-pdrn.webp":[1000,1053],"img/ig-hand-pink.webp":[1000,1000],"img/ig-hand-roundlab.webp":[1000,1114],"img/ig-mask.webp":[1000,1778],"img/ig-mist.webp":[1000,1778],"img/ig-quote.webp":[1000,1024],"img/ig-routine.webp":[1000,1778],"img/p-althea-eye-roller.webp":[1100,1048],"img/p-althea-mist.webp":[1100,1435],"img/p-body-peel.webp":[1100,1442],"img/p-boj-eye-serum.webp":[1100,1080],"img/p-cosrx-salicylic.webp":[1100,1455],"img/p-mochi-cleanser.webp":[1100,1074],"img/p-mud-mask.webp":[1100,1453],"img/p-pdrn-balm.webp":[1100,1442],"img/p-pdrn-eye-cream.webp":[1100,1430],"img/p-zero-foam.webp":[1100,1409],"img/poster-anua.webp":[540,960],"img/poster-mask.webp":[540,960],"img/poster-mist.webp":[540,960],"img/poster-routine.webp":[540,960],"img/ugc-bag.webp":[1000,1778],"img/ugc-face.webp":[1000,1778],"img/ugc-haul.webp":[1000,1778],"img/ugc-plants.webp":[1000,1777]};
+  const wh = s => { const d = IMG_WH[s]; return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
   /* ================= STATIC I18N ================= */
   function applyStatic() {
     document.documentElement.lang = lang;
@@ -476,6 +479,7 @@
     $$('[data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
     $$('[data-i18n-ph]').forEach(el => el.setAttribute('placeholder', t(el.dataset.i18nPh)));
     $$('[data-i18n-alt]').forEach(el => el.setAttribute('alt', t(el.dataset.i18nAlt)));
+    $$('[data-i18n-href]').forEach(el => el.setAttribute('href', t(el.dataset.i18nHref)));
     $$('[data-price]').forEach(el => el.textContent = fmt(+el.dataset.price));
     $$('[data-wa]').forEach(el => el.href = wa(T[lang].wa[el.dataset.wa]));
     $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
@@ -493,7 +497,7 @@
     const w = wish.includes(p.id);
     return `<article class="card in" style="--i:${i}" data-id="${p.id}">
       <a class="card-media" href="#/p/${p.id}" data-product="${p.id}" aria-label="${esc(p.name)}">
-        <img src="${p.img}" alt="${esc(p.brand + ' ' + p.name)}" loading="lazy">
+        <img src="${p.img}"${wh(p.img)} alt="${esc(p.brand + ' ' + p.name)}" loading="lazy">
         ${badgeHTML(p)}
         <span class="card-view">${t('view')}<svg><use href="#i-arrow"/></svg></span>
       </a>
@@ -545,7 +549,7 @@
     $('#concRow').innerHTML = CONCERNS.map(c => {
       const n = PRODUCTS.filter(p => p.concerns.includes(c.id)).length;
       return `<button class="conc" data-concern="${c.id}" aria-pressed="${filter.concern === c.id}" data-appear="up" data-dist="24">
-        <span class="conc-img"><img src="${c.img}" alt="" loading="lazy"></span>
+        <span class="conc-img"><img src="${c.img}"${wh(c.img)} alt="" loading="lazy"></span>
         <span class="conc-t"><b>${nameOf(c)}</b><small>${t('nProducts')(n)}</small></span></button>`;
     }).join('');
   }
@@ -589,18 +593,18 @@
   const rsSums = () => { let s = 0; return RS.map(x => (s = round2(s + P[x.id].price))); };
   function renderValue() {
     const sums = rsSums(); const b = bundlePrice(RS.map(x => x.id));
-    $('#rsMedia').innerHTML = RS.map((x, i) => `<img src="${P[x.id].img}" alt="" data-i="${i}"${i === 0 ? ' class="on"' : ''}>`).join('') +
+    $('#rsMedia').innerHTML = RS.map((x, i) => `<img src="${P[x.id].img}"${wh(P[x.id].img)} alt="" data-i="${i}"${i === 0 ? ' class="on"' : ''}>`).join('') +
       `<div class="rs-count"><span>${t('rsCount')}</span><b class="price" id="rsCountN">${fmt(rsShown)}</b></div><ol class="rs-dots">${RS.map(() => '<li></li>').join('')}</ol>`;
     $('#rsSteps').innerHTML = RS.map((x, i) => { const p = P[x.id]; return `<article class="rs-step" data-i="${i}">
-      <img class="rs-img-m" src="${p.img}" alt="" loading="lazy">
-      <div class="rs-body"><p class="rs-k"><span class="rs-n">${String(i + 1).padStart(2, '0')}</span><span>Step ${i + 1} · ${x.k[lang]}</span></p>
+      <img class="rs-img-m" src="${p.img}"${wh(p.img)} alt="" loading="lazy">
+      <div class="rs-body"><p class="rs-k"><span class="rs-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span>Step ${i + 1} · ${x.k[lang]}</span></p>
       <h3 class="rs-h">${x.h[lang]}</h3>
       <p class="rs-p"><b>${t('rsWhat')}</b> ${x.what[lang]}</p>
       <p class="rs-p rs-feel"><b>${t('rsFeel')}</b> ${x.feel[lang]}</p>${x.note ? `<p class="rs-note"><svg><use href="#i-care"/></svg><span>${x.note[lang]}</span></p>` : ''}
       <p class="rs-prod"><span>${esc(p.brand)} · ${esc(p.name)} · <span class="price">${fmt(p.price)}</span></span><a href="#/p/${p.id}" data-product="${p.id}">${t('rsMore')}<svg><use href="#i-arrow"/></svg></a></p>
       <p class="rs-run-m">${t('rsCount')} <b class="price">${fmt(sums[i])}</b></p></div></article>`; }).join('');
     $('#rsReveal').innerHTML = `<p class="rs-r-k">${t('rsRevealK')}</p><h2 class="h2 rs-r-h">${t('rsRevealH')}</h2>
-      <ul class="rs-thumbs">${RS.map(x => `<li><img src="${P[x.id].img}" alt="${esc(P[x.id].name)}" loading="lazy"></li>`).join('')}</ul>
+      <ul class="rs-thumbs">${RS.map(x => `<li><img src="${P[x.id].img}"${wh(P[x.id].img)} alt="${esc(P[x.id].name)}" loading="lazy"></li>`).join('')}</ul>
       <p class="rs-was-row"><span>${t('rsWasL')}</span><span class="rs-was price" id="rsWas">${fmt(rsRevealed ? b.sum : 0)}</span></p>
       <div class="rs-now"><b class="price" id="rsNow">${fmt(b.price)}</b><span class="save-chip">-${b.pct}%</span></div>
       <ul class="rs-lines"><li>${t('saveYou')(fmt(b.save))}</li><li>${t('rsPer')(fmt(round2(b.price / RS.length)))}</li><li>${t('rateLine')(fmt(rate3(b.price)))} <span class="rate-b">Scalapay</span><span class="rate-b">Klarna</span></li></ul>
@@ -673,7 +677,7 @@
         <div class="q-res-h"><h3 class="q-title">${t('qResH')}</h3></div>
         ${r.length < Number(quiz.a.steps) ? `<p class="q-safe"><svg><use href="#i-care"/></svg><span>${t('qSafe')(r.length)}</span></p>` : ''}
         ${r.some(x => x[1] === 'pdrn-balm') && r.some(x => P[x[1]].retArea === 'eye') ? `<p class="q-safe"><svg><use href="#i-care"/></svg><span>${RS.find(x => x.id === 'pdrn-balm').note[lang]}</span></p>` : ''}
-        <ol class="q-list">${r.map((x, i) => { const p = P[x[1]]; return `<li class="q-item" style="--i:${i}"><span class="q-n">${i + 1}</span><a href="#/p/${p.id}" data-product="${p.id}"><img src="${p.img}" alt="" loading="lazy"></a><a href="#/p/${p.id}" data-product="${p.id}" style="min-width:0"><small>${t('steps')[x[0]]}</small><b>${esc(p.name)}</b></a><span class="price">${fmt(p.price)}</span></li>`; }).join('')}</ol>
+        <ol class="q-list">${r.map((x, i) => { const p = P[x[1]]; return `<li class="q-item" style="--i:${i}"><span class="q-n">${i + 1}</span><a href="#/p/${p.id}" data-product="${p.id}"><img src="${p.img}"${wh(p.img)} alt="" loading="lazy"></a><a href="#/p/${p.id}" data-product="${p.id}" style="min-width:0"><small>${t('steps')[x[0]]}</small><b>${esc(p.name)}</b></a><span class="price">${fmt(p.price)}</span></li>`; }).join('')}</ol>
         <div class="q-total">${saveHTML(bundlePrice(r.map(x => x[1])), 'quiz', 'sm')}</div>
         <div class="q-actions"><button class="btn btn-berry btn-lg btn-glow" data-qadd><svg><use href="#i-bag"/></svg><span>${t('qAddAll')(fmt(bundlePrice(r.map(x => x[1])).price))}</span></button>
         <a class="btn btn-teal btn-lg" target="_blank" rel="noopener" href="${wa(T[lang].wa.quiz(labelOf(0, quiz.a.skin), labelOf(1, quiz.a.concern), r.map((x, i) => `${i + 1}. ${t('steps')[x[0]]}: ${P[x[1]].name} – ${fmt(P[x[1]].price)}`).join('\n'), fmt(tot)))}"><svg><use href="#i-wa"/></svg><span>${t('qAsk')}</span></a>
@@ -757,10 +761,10 @@
     $('#drawerFoot').hidden = false;
     const recs = recommendForCart(cart, { limit: isMobile() ? 1 : 2 });
     const recKeys = recs.map(r => r.id).join(','); const fresh = recKeys !== lastRecKeys; const prevKeys = lastRecKeys.split(','); lastRecKeys = recKeys;
-    $('#drawerBody').innerHTML = cart.map(l => { const p = P[l.id]; return `<div class="line"><a href="#/p/${p.id}" data-product="${p.id}" data-close-drawer><img src="${p.img}" alt=""></a>
-      <div><small>${esc(p.brand)}</small><b>${esc(p.name)}</b><div class="line-ctl"><div class="qty"><button data-lq="${p.id}" data-d="-1" aria-label="-"><svg><use href="#i-minus"/></svg></button><output>${l.qty}</output><button data-lq="${p.id}" data-d="1" aria-label="+"><svg><use href="#i-plus"/></svg></button></div>
+    $('#drawerBody').innerHTML = cart.map(l => { const p = P[l.id]; return `<div class="line"><a href="#/p/${p.id}" data-product="${p.id}" data-close-drawer><img src="${p.img}"${wh(p.img)} alt=""></a>
+      <div><small>${esc(p.brand)}</small><b>${esc(p.name)}</b><div class="line-ctl"><div class="qty"><button data-lq="${p.id}" data-d="-1" aria-label="${t('qtyMinus')}"><svg><use href="#i-minus"/></svg></button><output>${l.qty}</output><button data-lq="${p.id}" data-d="1" aria-label="${t('qtyPlus')}"><svg><use href="#i-plus"/></svg></button></div>
       <button class="line-rm" data-rm="${p.id}">${t('remove')}</button></div></div><span class="price">${fmt(p.price * l.qty)}</span></div>`; }).join('') +
-      (recs.length ? `<div class="upsell"><p>${t('upsell')}</p>${recs.map(r => { const p = P[r.id]; const rs = recReason(r, 'cart'); return `<div class="up-item${fresh && !prevKeys.includes(r.id) ? ' rec-in' : ''}" data-key="${r.id}"><a href="#/p/${p.id}" data-product="${p.id}" data-close-drawer><img src="${p.img}" alt=""></a><div><b>${esc(p.name)}</b><span class="up-why">${rs.main}</span>${rs.extra.map(x => `<span class="up-extra">${x}</span>`).join('')}<span class="price">${fmt(p.price)}</span></div><button class="up-add" data-upadd="${p.id}"${r.bundle ? ` data-upb="${r.bundle.type}|${r.bundle.ids.join(',')}"` : ''}><svg><use href="#i-plus"/></svg>${t('add')}</button></div>`; }).join('')}</div>` : '');
+      (recs.length ? `<div class="upsell"><p>${t('upsell')}</p>${recs.map(r => { const p = P[r.id]; const rs = recReason(r, 'cart'); return `<div class="up-item${fresh && !prevKeys.includes(r.id) ? ' rec-in' : ''}" data-key="${r.id}"><a href="#/p/${p.id}" data-product="${p.id}" data-close-drawer><img src="${p.img}"${wh(p.img)} alt=""></a><div><b>${esc(p.name)}</b><span class="up-why">${rs.main}</span>${rs.extra.map(x => `<span class="up-extra">${x}</span>`).join('')}<span class="price">${fmt(p.price)}</span></div><button class="up-add" data-upadd="${p.id}"${r.bundle ? ` data-upb="${r.bundle.type}|${r.bundle.ids.join(',')}"` : ''}><svg><use href="#i-plus"/></svg>${t('add')}</button></div>`; }).join('')}</div>` : '');
     $('#drawerFoot').innerHTML = `<div class="sub sub-s"><span>${t('subtotal')}</span><span class="price">${fmt(sub)}</span></div>
       ${ds.map(d => `<div class="sub sub-disc"><span>${t('disc_' + d.type)} <span class="save-chip">-${Math.round(BUNDLE_PCT * 100)}%</span></span><span class="price">−${fmt(d.save)}</span></div>`).join('')}
       ${ds.length ? `<p class="sub-note">${t('saveTbc')}</p>` : ''}
@@ -770,7 +774,7 @@
       <a class="btn btn-outline btn-block" target="_blank" rel="noopener" href="${wa(cartWaText())}"><svg><use href="#i-wa"/></svg>${t('orderWa')}</a>`;
     $('#modalWa').href = wa(cartWaText());
   }
-  function openDrawer() { if ($('#drawer').classList.contains('on')) return; closeAll(); $('#drawer').classList.add('on'); $('#scrim').classList.add('on'); $('#drawer').setAttribute('aria-hidden', 'false'); lock(true); setTimeout(() => $('#drawerClose').focus({ preventScroll: true }), 50); }
+  function openDrawer() { if ($('#drawer').classList.contains('on')) return; closeAll(); $('#toast').classList.remove('on'); $('#drawer').classList.add('on'); $('#scrim').classList.add('on'); $('#drawer').setAttribute('aria-hidden', 'false'); lock(true); setTimeout(() => $('#drawerClose').focus({ preventScroll: true }), 50); }
   function closeDrawer() { if (!$('#drawer').classList.contains('on')) return; $('#drawer').classList.remove('on'); $('#scrim').classList.remove('on'); $('#drawer').setAttribute('aria-hidden', 'true'); lock(false); }
   function openModal() { $('#modalWa').href = wa(cartWaText()); $('#modal').classList.add('on'); $('#modal').setAttribute('aria-hidden', 'false'); }
   function closeModal() { $('#modal').classList.remove('on'); $('#modal').setAttribute('aria-hidden', 'true'); }
@@ -867,11 +871,11 @@
     const views = p.gallery.length > 1 ? p.gallery.map(src => ({ src, z: 1, pos: '50% 50%' })) : [];
     const g = views.length ? views : [{ src: p.img, z: 1, pos: '50% 50%' }, { src: p.img, z: 1.7, pos: '50% 45%' }, { src: p.img, z: 1.45, pos: '50% 85%' }];
     const mainImg = $('#gMainImg');
-    mainImg.src = p.img; mainImg.alt = `${p.brand} ${p.name}`; mainImg.style.objectPosition = '50% 50%'; mainImg.style.transformOrigin = '50% 50%';
+    mainImg.loading = 'eager'; mainImg.src = p.img; mainImg.alt = `${p.brand} ${p.name}`; mainImg.style.objectPosition = '50% 50%'; mainImg.style.transformOrigin = '50% 50%';
     $('#gMain').classList.remove('zoom'); $('#gMain').dataset.z = '1';
     $('#gMain').querySelector('.g-hint')?.remove();
     $('#gMain').insertAdjacentHTML('beforeend', `<span class="g-hint">${matchMedia('(hover: none)').matches ? t('zoomHintT') : t('zoomHint')}</span>`);
-    $('#gThumbs').innerHTML = g.map((v, i) => `<button class="g-thumb" data-g="${i}" data-src="${v.src}" data-z="${v.z}" data-pos="${v.pos}" aria-pressed="${i === 0}" aria-label="${i + 1}"><img src="${v.src}" alt="" style="transform:scale(${v.z});transform-origin:${v.pos}"></button>`).join('');
+    $('#gThumbs').innerHTML = g.map((v, i) => `<button class="g-thumb" data-g="${i}" data-src="${v.src}" data-z="${v.z}" data-pos="${v.pos}" aria-pressed="${i === 0}" aria-label="${i + 1}"><img src="${v.src}"${wh(v.src)} alt="" style="transform:scale(${v.z});transform-origin:${v.pos}"></button>`).join('');
     mainImg.style.transform = '';
     $('#pdpBrand').textContent = p.brand;
     $('#pdpName').textContent = p.name;
@@ -896,7 +900,7 @@
     $$('#pdpInfo > *').forEach(el => { el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; });
     // bundle
     const q = P[(R && R.pair && P[R.pair.slug]) ? R.pair.slug : p.pair]; const bb = bundlePrice([p.id, q.id]);
-    const bItem = x => `<a class="b-item" href="#/p/${x.id}" data-product="${x.id}"><img src="${x.img}" alt=""><span><small>${esc(x.brand)}</small><b>${esc(x.name)}</b><span class="price">${fmt(x.price)}</span></span></a>`;
+    const bItem = x => `<a class="b-item" href="#/p/${x.id}" data-product="${x.id}"><img src="${x.img}"${wh(x.img)} alt=""><span><small>${esc(x.brand)}</small><b>${esc(x.name)}</b><span class="price">${fmt(x.price)}</span></span></a>`;
     $('#bundle').innerHTML = `<div class="bundle-h"><h2 class="h2">${t('bundleH')}</h2><p>${shortOf(p.id) ? `<b>${t('bundleWhy')}</b> ${mark(cap1(shortOf(p.id).pair))}` : (R && R.pair ? `<b>${t('bundleWhy')}</b> ${mark(R.pair.why)}` : t('bundleP'))}</p></div>
       <div class="bundle-body">${bItem(p)}<span class="b-plus">+</span>${bItem(q)}<div class="b-tot">${saveHTML(bb, 'pair', 'sm')}<button class="btn btn-berry btn-lg btn-block" data-bundle="${p.id},${q.id}" data-btype="pair"><svg><use href="#i-bag"/></svg>${t('bundleBtn')(fmt(bb.price))}</button></div></div>`;
     // related: same concern first
@@ -940,9 +944,9 @@
     // founder video
     if (p.video) {
       const r = REELS.find(x => x.id === p.video);
-      $('#pdpFv').innerHTML = `<button class="fv-card" data-reel="${r.id}"><span class="fv-media"><img src="${r.poster}" alt="" loading="lazy"><span class="fv-play"><svg><use href="#i-play"/></svg></span><span class="reel-badge"><svg><use href="#i-ig"/></svg>${t('reelBadge')}</span></span><span class="fv-txt"><span class="fv-k">${t('fvK')}</span><b class="fv-h">${t('fvReal')}</b><span class="fv-p">${t('fvRealP')}</span><span class="fv-cta">${t('fvWatch')}<svg><use href="#i-arrow"/></svg></span></span></button>`;
+      $('#pdpFv').innerHTML = `<button class="fv-card" data-reel="${r.id}"><span class="fv-media"><img src="${r.poster}"${wh(r.poster)} alt="" loading="lazy"><span class="fv-play"><svg><use href="#i-play"/></svg></span><span class="reel-badge"><svg><use href="#i-ig"/></svg>${t('reelBadge')}</span></span><span class="fv-txt"><span class="fv-k">${t('fvK')}</span><b class="fv-h">${t('fvReal')}</b><span class="fv-p">${t('fvRealP')}</span><span class="fv-cta">${t('fvWatch')}<svg><use href="#i-arrow"/></svg></span></span></button>`;
     } else {
-      $('#pdpFv').innerHTML = `<button class="fv-card is-ph" data-fvph="${p.id}"><span class="fv-media"><img src="${p.img}" alt="" loading="lazy"><span class="fv-play"><svg><use href="#i-play"/></svg></span><span class="fv-badge">${t('fvBadge')}</span></span><span class="fv-txt"><span class="fv-k">${t('fvK')}</span><b class="fv-h">${t('fvPh')}</b><span class="fv-cta">${t('fvPhCta')}<svg><use href="#i-arrow"/></svg></span></span></button>`;
+      $('#pdpFv').innerHTML = `<button class="fv-card is-ph" data-fvph="${p.id}"><span class="fv-media"><img src="${p.img}"${wh(p.img)} alt="" loading="lazy"><span class="fv-play"><svg><use href="#i-play"/></svg></span><span class="fv-badge">${t('fvBadge')}</span></span><span class="fv-txt"><span class="fv-k">${t('fvK')}</span><b class="fv-h">${t('fvPh')}</b><span class="fv-cta">${t('fvPhCta')}<svg><use href="#i-arrow"/></svg></span></span></button>`;
     }
     if (!R) { $('#pdpFit').innerHTML = ''; $('#pdpFaq').innerHTML = ''; }
     else {
@@ -963,7 +967,7 @@
       const b = bundlePrice(ids);
       const lab = id => { const x = P[id]; if (x.cats.includes('detergenti')) return t('r3Steps').c; if (x.cats.includes('occhi')) return t('r3Steps').e; if (x.cats.includes('mist') || id === 'pdrn-balm') return t('r3Steps').h; return t('r3Steps').t; };
       $('#pdpR3').innerHTML = `<div class="r3-head"><h2 class="h2">${t('r3H')}</h2><p class="sec-sub">${t('r3Note')}</p></div>
-        <div class="r3-body"><ol class="r3-steps">${ids.map((id, i) => { const x = P[id]; const me = id === p.id; return `<li class="r3-step${me ? ' is-me' : ''}"><a href="#/p/${id}" data-product="${id}"><span class="r3-n">${i + 1} · ${lab(id)}</span><span class="r3-img"><img src="${x.img}" alt="" loading="lazy">${me ? `<span class="r3-me">${t('r3This')}</span>` : ''}</span><b>${esc(x.name)}</b><span class="price">${fmt(x.price)}</span></a></li>`; }).join('')}</ol>
+        <div class="r3-body"><ol class="r3-steps">${ids.map((id, i) => { const x = P[id]; const me = id === p.id; return `<li class="r3-step${me ? ' is-me' : ''}"><a href="#/p/${id}" data-product="${id}"><span class="r3-n">${i + 1} · ${lab(id)}</span><span class="r3-img"><img src="${x.img}"${wh(x.img)} alt="" loading="lazy">${me ? `<span class="r3-me">${t('r3This')}</span>` : ''}</span><b>${esc(x.name)}</b><span class="price">${fmt(x.price)}</span></a></li>`; }).join('')}</ol>
         <div class="r3-buy">${saveHTML(b, 'r3', 'sm')}<button class="btn btn-berry btn-lg btn-block" data-bundle="${ids.join(',')}" data-btype="r3"><svg><use href="#i-bag"/></svg>${t('r3Btn')(fmt(b.price))}</button></div></div>`;
     }
   }
@@ -1037,14 +1041,14 @@
     const q = $('#searchInput').value.trim().toLowerCase();
     let list = PRODUCTS;
     if (q) list = PRODUCTS.filter(p => [p.name, p.brand, p.benefit[lang], ...p.cats.map(c => nameOf(CATS.find(x => x.id === c))), ...p.concerns.map(c => nameOf(CONCERNS.find(x => x.id === c)))].join(' ').toLowerCase().includes(q));
-    $('#searchRes').innerHTML = list.length ? list.slice(0, 6).map(p => `<a class="s-item" href="#/p/${p.id}" data-product="${p.id}"><img src="${p.img}" alt=""><span><b>${esc(p.name)}</b><small>${esc(p.brand)} · ${p.benefit[lang]}</small></span><span class="price">${fmt(p.price)}</span></a>`).join('') : `<p class="s-empty">${t('noRes')(esc(q))}</p>`;
+    $('#searchRes').innerHTML = list.length ? list.slice(0, 6).map(p => `<a class="s-item" href="#/p/${p.id}" data-product="${p.id}"><img src="${p.img}"${wh(p.img)} alt=""><span><b>${esc(p.name)}</b><small>${esc(p.brand)} · ${p.benefit[lang]}</small></span><span class="price">${fmt(p.price)}</span></a>`).join('') : `<p class="s-empty">${t('noRes')(esc(q))}</p>`;
   }
   function closeAll(keepDrawer) { closeMega(); closeMenu(); closeSearch(); if (!keepDrawer) { closeDrawer(); closeModal(); } }
 
   /* ================= REELS + LIGHTBOX ================= */
   function renderReels() {
     $('#reelRow').innerHTML = REELS.map((r, i) => `<button class="reel" data-reel="${r.id}" aria-label="${esc(t('reelPlay')(nameOf(r)))}" data-appear="up" data-dist="24" data-delay="${(i * 0.08).toFixed(2)}">
-      <img src="${r.poster}" alt="" loading="lazy"><span class="reel-badge"><svg><use href="#i-ig"/></svg>${t('reelBadge')}</span>
+      <img src="${r.poster}"${wh(r.poster)} alt="" loading="lazy"><span class="reel-badge"><svg><use href="#i-ig"/></svg>${t('reelBadge')}</span>
       <span class="reel-play"><svg><use href="#i-play"/></svg></span><span class="reel-cap">${esc(nameOf(r))}</span></button>`).join('');
   }
   const lb = $('#lb'), lbV = $('#lbVideo');
@@ -1064,7 +1068,7 @@
     const p = P[pid]; if (!p) return;
     curReel = null; closeAll(); lbReset();
     lbV.pause(); lbV.removeAttribute('src'); lbV.load(); lbV.hidden = true;
-    $('#lbPh').innerHTML = `<img src="${p.img}" alt=""><div class="lb-ph-in"><span class="fv-badge">${t('fvBadge')}</span><p class="lb-ph-h">${t('phMsg')}</p><p class="lb-ph-p">${t('phSub')}</p><b class="lb-ph-n">${esc(p.name)}</b>
+    $('#lbPh').innerHTML = `<img src="${p.img}"${wh(p.img)} alt=""><div class="lb-ph-in"><span class="fv-badge">${t('fvBadge')}</span><p class="lb-ph-h">${t('phMsg')}</p><p class="lb-ph-p">${t('phSub')}</p><b class="lb-ph-n">${esc(p.name)}</b>
       <a class="btn btn-teal lb-ph-ask" href="${wa(T[lang].wa.fv(p))}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>${t('phAsk')}</a></div>`;
     $('#lbPh').hidden = false; $('#lbCap').textContent = p.name;
     lbShow();
@@ -1072,7 +1076,7 @@
   function lbEndCard() {
     if (!curReel) return;
     const p = curReel.product && P[curReel.product];
-    $('#lbEnd').innerHTML = `<div class="lb-end-in">${p ? `<span class="lb-end-k">${t('lbEndK')}</span><img src="${p.img}" alt=""><b>${esc(p.name)}</b><span class="price">${fmt(p.price)}</span>
+    $('#lbEnd').innerHTML = `<div class="lb-end-in">${p ? `<span class="lb-end-k">${t('lbEndK')}</span><img src="${p.img}"${wh(p.img)} alt=""><b>${esc(p.name)}</b><span class="price">${fmt(p.price)}</span>
       <button class="btn btn-berry btn-block" data-lbadd="${p.id}"><svg><use href="#i-bag"/></svg>${t('lbAdd')}</button>` :
       `<a class="btn btn-berry btn-block" href="#shop" data-scroll data-lbclose>${t('lbShop')}</a>`}
       <button class="btn lb-replay btn-block" data-replay><svg><use href="#i-play"/></svg>${t('lbReplay')}</button></div>`;

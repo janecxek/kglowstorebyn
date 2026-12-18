@@ -3,19 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>KGLOW STOREBYN · La tua skincare coreana</title>
-<meta name="description" content="Skincare coreana selezionata da Nicole & Noemi, con consulenza gratuita e routine personalizzata.">
+<title>KGLOW STOREBYN · Skincare coreana originale | KGlow Store by N</title>
+<meta name="description" content="Skincare coreana originale selezionata da Nicole &amp; Noemi: Medicube, Dr. Althea, Beauty of Joseon, COSRX. Consulenza gratuita su WhatsApp e routine personalizzata.">
 <meta name="theme-color" content="#FFF8F5">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23F7E3E1'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' font-family='Georgia' fill='%232B1F22'%3EK%3C/text%3E%3C/svg%3E">
+<!-- SITE DOMAIN: https://kglowstore.it is used for canonical, Open Graph and sitemap URLs. Change it here, in sitemap.xml and robots.txt if the site lives elsewhere. -->
+<link rel="canonical" href="https://kglowstore.it/">
+<link rel="alternate" hreflang="it" href="https://kglowstore.it/">
+<link rel="alternate" hreflang="en" href="https://kglowstore.it/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://kglowstore.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KGLOW STOREBYN">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://kglowstore.it/">
+<meta property="og:title" content="KGLOW STOREBYN · La tua skincare coreana">
+<meta property="og:description" content="Skincare coreana originale selezionata da Nicole &amp; Noemi, con consulenza gratuita su WhatsApp e routine personalizzata.">
+<meta property="og:image" content="https://kglowstore.it/img/og-kglow.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KGLOW STOREBYN · La tua skincare coreana">
+<meta name="twitter:description" content="Skincare coreana originale selezionata da Nicole &amp; Noemi, con consulenza gratuita su WhatsApp e routine personalizzata.">
+<meta name="twitter:image" content="https://kglowstore.it/img/og-kglow.jpg">
+<meta name="twitter:image:alt" content="Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="fonts/generalsans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-woman-m.webp" imagesrcset="img/hero-woman-m-800.webp 800w, img/hero-woman-m.webp 1100w" imagesizes="100vw" type="image/webp" media="(max-width: 900px), (max-aspect-ratio: 6/5)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-woman.webp" imagesrcset="img/hero-woman-1600.webp 1600w, img/hero-woman.webp 2400w" imagesizes="100vw" type="image/webp" media="(min-width: 900.02px) and (min-aspect-ratio: 1201/1000)" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineStore",
+  "@id": "https://kglowstore.it/#store",
+  "name": "KGLOW STOREBYN",
+  "alternateName": "KGlow Store by N",
+  "url": "https://kglowstore.it/",
+  "logo": "https://kglowstore.it/icon-512.png",
+  "image": "https://kglowstore.it/img/og-kglow.jpg",
+  "description": "Skincare coreana originale selezionata da Nicole & Noemi, con consulenza gratuita su WhatsApp e routine personalizzata.",
+  "founder": [{ "@type": "Person", "name": "Nicole Traniello" }, { "@type": "Person", "name": "Noemi Traniello" }],
+  "sameAs": ["https://www.instagram.com/kglowstorebyn/"],
+  "contactPoint": { "@type": "ContactPoint", "telephone": "+39 349 111 7104", "contactType": "customer service", "availableLanguage": ["Italian", "English"] },
+  "areaServed": "IT",
+  "currenciesAccepted": "EUR"
+}
+</script>
 <link rel="stylesheet" href="js/lenis.css">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
 <script>
+  /* ?lang=en is the English version: point its canonical at itself */
+  try { if (new URLSearchParams(location.search).get('lang') === 'en') document.querySelector('link[rel=canonical]').href = 'https://kglowstore.it/?lang=en'; } catch (e) { }
   /* hero image fallback: hero-m.webp (mobile) -> hero.webp -> p-pdrn-balm.webp */
   window.kgHeroFail = function (img) {
     var s = img.parentNode.querySelectorAll('source');
     if (s.length) { for (var i = 0; i < s.length; i++) s[i].parentNode.removeChild(s[i]); return; }
     if (img.getAttribute('data-fb')) return;
-    img.setAttribute('data-fb', '1'); img.classList.add('is-fallback'); img.src = 'img/p-pdrn-balm.webp';
+    img.setAttribute('data-fb', '1'); img.classList.add('is-fallback'); img.removeAttribute('srcset'); img.src = 'img/p-pdrn-balm.webp';
   };
 </script>
 </head>
@@ -45,7 +92,7 @@
 <a class="skip" href="#shop" data-i18n="skip">Vai ai prodotti</a>
 
 <!-- 1 · announcement bar -->
-<div class="announce" role="region" aria-label="Avvisi">
+<div class="announce" role="region" aria-label="Avvisi" data-i18n-aria="announceAria">
   <div class="announce-track">
     <p class="announce-msg is-on" data-i18n="ann2">Spedizione gratuita da 49 € 🚚 <span class="tbc-light">[soglia da confermare]</span></p>
     <p class="announce-msg" data-i18n="ann1">Consulenza skincare gratuita su WhatsApp 🫧</p>
@@ -59,7 +106,7 @@
     <a class="logo" href="#top" data-home aria-label="KGLOW STOREBYN, home">
       <span class="logo-k">KGLOW</span><span class="logo-s">STOREBYN</span>
     </a>
-    <nav class="nav" aria-label="Principale">
+    <nav class="nav" aria-label="Principale" data-i18n-aria="navMain">
       <div class="nav-item has-mega">
         <button class="nav-link" id="shopBtn" aria-expanded="false" aria-controls="mega"><span data-i18n="navShop">Shop</span><svg class="ico-chev"><use href="#i-chev"/></svg></button>
         <div class="mega" id="mega">
@@ -73,7 +120,7 @@
               <ul id="megaConcerns"></ul>
             </div>
             <a class="mega-feature" href="#/p/pdrn-balm" data-product="pdrn-balm">
-              <span class="mega-img"><img src="img/p-pdrn-balm.webp" alt="MEDICUBE PDRN pink collagen multi balm" loading="lazy"></span>
+              <span class="mega-img"><img src="img/p-pdrn-balm.webp" alt="MEDICUBE PDRN pink collagen multi balm" loading="lazy" width="1100" height="1442"></span>
               <span class="mega-tag" data-i18n="badge_pick">Scelto da noi</span>
               <span class="mega-name">PDRN pink collagen multi balm</span>
               <span class="mega-price price" data-price="22"></span>
@@ -98,14 +145,14 @@
     <div class="search-in">
       <svg class="search-ico"><use href="#i-search"/></svg>
       <input id="searchInput" type="search" autocomplete="off" placeholder="Cerca un prodotto, un brand, un'esigenza…" data-i18n-ph="searchPh">
-      <button class="icon-btn" id="searchClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+      <button class="icon-btn" id="searchClose" aria-label="Chiudi" data-i18n-aria="close"><svg><use href="#i-x"/></svg></button>
     </div>
     <div class="search-res" id="searchRes"></div>
   </div>
 </header>
 
 <!-- mobile menu -->
-<div class="mmenu" id="mmenu" aria-hidden="true">
+<div class="mmenu" id="mmenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu" data-i18n-aria="menuAria">
   <div class="mmenu-in">
     <nav class="mmenu-links">
       <a href="#shop" data-scroll data-i18n="mShop">Shop</a>
@@ -133,30 +180,30 @@
     <div class="hero-media" id="heroMedia">
       <div class="hero-slides">
         <picture class="hero-slide is-on" data-i="0">
-          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" srcset="img/hero-woman-m.webp">
-          <img src="img/hero-woman.webp" alt="Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen" fetchpriority="high" onerror="kgHeroFail(this)" data-i18n-alt="heroAlt">
+          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" srcset="img/hero-woman-m-800.webp 800w, img/hero-woman-m.webp 1100w" sizes="100vw" width="1100" height="1215">
+          <img src="img/hero-woman.webp" srcset="img/hero-woman-1600.webp 1600w, img/hero-woman.webp 2400w" sizes="100vw" alt="Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen" fetchpriority="high" onerror="kgHeroFail(this)" data-i18n-alt="heroAlt" width="2400" height="1351">
         </picture>
         <picture class="hero-slide" data-i="1">
           <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-2-m.webp">
-          <img data-src="img/hero-woman-2.webp" alt="" decoding="async">
+          <img data-src="img/hero-woman-2.webp" alt="" decoding="async" width="2400" height="1351">
         </picture>
         <picture class="hero-slide" data-i="2">
           <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-3-m.webp">
-          <img data-src="img/hero-woman-3.webp" alt="" decoding="async">
+          <img data-src="img/hero-woman-3.webp" alt="" decoding="async" width="2400" height="1351">
         </picture>
         <picture class="hero-slide" data-i="3">
           <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-4-m.webp">
-          <img data-src="img/hero-woman-4.webp" alt="" decoding="async">
+          <img data-src="img/hero-woman-4.webp" alt="" decoding="async" width="2400" height="1351">
         </picture>
       </div>
       <div class="hero-shop">
         <a class="hero-tag" id="heroTag" href="#/p/pdrn-balm" data-product="pdrn-balm">
-          <span class="hero-tag-img"><img id="heroTagImg" src="img/p-pdrn-balm.webp" alt="" loading="lazy"></span>
+          <span class="hero-tag-img"><img id="heroTagImg" src="img/p-pdrn-balm.webp" alt="" loading="lazy" width="1100" height="1442"></span>
           <span class="hero-tag-txt"><span class="hero-tag-b" id="heroTagB">In foto · MEDICUBE</span><span class="hero-tag-n" id="heroTagN">PDRN pink collagen multi balm</span></span>
           <span class="hero-tag-p price" id="heroTagP">22,00 €</span>
           <svg class="hero-tag-a"><use href="#i-arrow"/></svg>
         </a>
-        <div class="hero-ctrl" id="heroCtrl"><div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide"></div><div class="hero-prog"><i id="heroProg"></i></div></div>
+        <div class="hero-ctrl" id="heroCtrl"><div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide" data-i18n-aria="slides"><button role="tab" data-hero="0" aria-label="In foto: PDRN pink collagen multi balm" aria-selected="true"></button><button role="tab" data-hero="1" aria-label="In foto: Face mist 345" aria-selected="false"></button><button role="tab" data-hero="2" aria-label="In foto: Revive Eye Serum: Ginseng + Retinal" aria-selected="false"></button><button role="tab" data-hero="3" aria-label="In foto: Zero pore blackhead mud mask" aria-selected="false"></button></div><div class="hero-prog"><i id="heroProg"></i></div></div>
       </div>
     </div>
     <div class="hero-inner">
@@ -217,7 +264,7 @@
         <svg><use href="#i-chev"/></svg>
       </label>
     </div>
-    <div class="filters" id="filters" role="toolbar" aria-label="Filtri"></div>
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtri" data-i18n-aria="filtersAria"></div>
     <div class="grid" id="grid"></div>
     <div class="grid-empty" id="gridEmpty" hidden>
       <p data-i18n="emptyGrid">Nessun prodotto con questi filtri.</p>
@@ -289,10 +336,10 @@
       <a class="link-arrow" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span data-i18n="ugcLink">Tutte le storie in evidenza su Instagram</span><svg><use href="#i-arrow"/></svg></a>
     </div>
     <div class="ugc-row" data-lenis-prevent-wheel>
-      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-haul.webp" alt="Storia di una cliente con i prodotti e la borsa KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.08" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-face.webp" alt="Storia di una cliente: Prodotti top" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.16" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-bag.webp" alt="Storia di una cliente con la borsa KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" data-delay="0.24" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-plants.webp" alt="Storia di una cliente con i prodotti KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-haul.webp" alt="Storia di una cliente con i prodotti e la borsa KGlow" data-i18n-alt="altUgc1" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.08" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-face.webp" alt="Storia di una cliente: Prodotti top" data-i18n-alt="altUgc2" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.16" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-bag.webp" alt="Storia di una cliente con la borsa KGlow" data-i18n-alt="altUgc3" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" data-delay="0.24" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-plants.webp" alt="Storia di una cliente con i prodotti KGlow" data-i18n-alt="altUgc4" loading="lazy" width="1000" height="1777"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
     </div>
   </section>
 
@@ -303,12 +350,12 @@
       <a class="btn btn-ghost" href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span data-i18n="igCta">Seguici @kglowstorebyn</span></a>
     </div>
     <div class="insta-grid" data-stagger="0.06">
-      <a href="https://www.instagram.com/p/DYzB_X9sVLS/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-pink.webp" alt="Medicube Collagen night wrapping mask" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a href="https://www.instagram.com/p/DYzB0VNsG_3/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-foam.webp" alt="Medicube Zero foam cleanser" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a href="https://www.instagram.com/p/DYzBQQ0MayY/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-arencia.webp" alt="Arencia" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a href="https://www.instagram.com/p/DYzBpJts6NI/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-orange.webp" alt="Medicube" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a href="https://www.instagram.com/p/DYzEGhYMeI4/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-cosrx2.webp" alt="COSRX" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
-      <a href="https://www.instagram.com/p/DYzCxpdswy3/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-roundlab.webp" alt="Round Lab" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzB_X9sVLS/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-pink.webp" alt="Medicube Collagen night wrapping mask" loading="lazy" width="1000" height="1000"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzB0VNsG_3/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-foam.webp" alt="Medicube Zero foam cleanser" loading="lazy" width="1000" height="1034"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzBQQ0MayY/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-arencia.webp" alt="Arencia" loading="lazy" width="1000" height="1073"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzBpJts6NI/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-orange.webp" alt="Medicube" loading="lazy" width="1000" height="1091"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzEGhYMeI4/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-cosrx2.webp" alt="COSRX" loading="lazy" width="1000" height="1179"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzCxpdswy3/" target="_blank" rel="noopener" data-appear="up" data-dist="20"><img src="img/ig-hand-roundlab.webp" alt="Round Lab" loading="lazy" width="1000" height="1114"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
     </div>
   </section>
 
@@ -339,7 +386,7 @@
     <nav class="crumbs" aria-label="Breadcrumb" id="crumbs"></nav>
     <div class="pdp-main">
       <div class="gallery">
-        <div class="g-main" id="gMain"><img id="gMainImg" src="img/p-pdrn-balm.webp" alt=""></div>
+        <div class="g-main" id="gMain"><img id="gMainImg" src="img/p-pdrn-balm.webp" alt="" width="1100" height="1442" loading="lazy"></div>
         <div class="g-thumbs" id="gThumbs"></div>
       </div>
       <section class="fv" id="pdpFv"></section>
@@ -353,14 +400,14 @@
         <ul class="pdp-chips" id="pdpChips"></ul>
         <div class="pdp-short" id="pdpShort"></div>
         <div class="proof">
-          <a class="proof-l" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="avs"><span class="av av1"><img src="img/ugc-face.webp" alt=""></span><span class="av av2"><img src="img/ugc-bag.webp" alt=""></span><span class="av av3"><img src="img/ugc-haul.webp" alt=""></span></span><span data-i18n="proofTxt">Le nostre clienti con KGlow 💙</span></a>
+          <a class="proof-l" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="avs"><span class="av av1"><img src="img/ugc-face.webp" alt="" width="1000" height="1778" loading="lazy"></span><span class="av av2"><img src="img/ugc-bag.webp" alt="" width="1000" height="1778" loading="lazy"></span><span class="av av3"><img src="img/ugc-haul.webp" alt="" width="1000" height="1778" loading="lazy"></span></span><span data-i18n="proofTxt">Le nostre clienti con KGlow 💙</span></a>
           <a class="proof-chip" data-wa="consult" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-i18n="proofChip">Consulenza gratuita con Nicole &amp; Noemi</span></a>
         </div>
         <div class="pdp-buy">
           <div class="qty" id="pdpQty">
-            <button data-q="-1" aria-label="-"><svg><use href="#i-minus"/></svg></button>
-            <output id="pdpQtyN">1</output>
-            <button data-q="1" aria-label="+"><svg><use href="#i-plus"/></svg></button>
+            <button data-q="-1" aria-label="Diminuisci la quantità" data-i18n-aria="qtyMinus"><svg><use href="#i-minus"/></svg></button>
+            <output id="pdpQtyN" aria-live="polite">1</output>
+            <button data-q="1" aria-label="Aumenta la quantità" data-i18n-aria="qtyPlus"><svg><use href="#i-plus"/></svg></button>
           </div>
           <button class="btn btn-berry btn-xl btn-glow" id="pdpAdd"><svg><use href="#i-bag"/></svg><span data-i18n="addToCart">Aggiungi al carrello</span></button>
         </div>
@@ -389,9 +436,9 @@
       </div>
       <div class="rev-grid">
         <div class="rev-stories">
-          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-face.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Prodotti top 💙”</span></a>
-          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.1"><img src="img/ugc-haul.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Tutti qui ❤️”</span></a>
-          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-bag.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span></a>
+          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-face.webp" alt="" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Prodotti top 💙”</span></a>
+          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.1"><img src="img/ugc-haul.webp" alt="" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Tutti qui ❤️”</span></a>
+          <a class="rev-story" aria-label="Storia di una cliente su Instagram" data-i18n-aria="storyLink" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-bag.webp" alt="" loading="lazy" width="1000" height="1778"><svg class="ig-corner"><use href="#i-ig"/></svg></span></a>
         </div>
         <div class="rev-widget">
           <p class="rev-w-k" data-i18n="revW">Recensioni</p>
@@ -406,7 +453,7 @@
     <section class="r3" id="pdpR3"></section>
 
     <section class="ask" id="pdpAsk">
-      <span class="ask-img"><img src="img/poster-routine.webp" alt="" loading="lazy"></span>
+      <span class="ask-img"><img src="img/poster-routine.webp" alt="" loading="lazy" width="540" height="960"></span>
       <div class="ask-txt">
         <h2 class="ask-h" data-i18n="askH">Hai dubbi? Scrivici, ti rispondiamo noi</h2>
         <p data-i18n="askP">Nicole &amp; Noemi rispondono di persona su WhatsApp, prima e dopo l’acquisto.</p>
@@ -421,7 +468,7 @@
     <p class="pdp-src" data-i18n="pdpSrc">Informazioni basate sulle schede ufficiali del brand e dei rivenditori.</p>
   </div>
   <div class="sticky-atc" id="stickyAtc">
-    <img id="stickyImg" src="img/p-pdrn-balm.webp" alt="">
+    <img id="stickyImg" src="img/p-pdrn-balm.webp" alt="" width="1100" height="1442" loading="lazy">
     <div class="sticky-p"><b class="price" id="stickyPrice">22,00 €</b><small id="stickyRate"></small></div>
     <button class="btn btn-berry" id="stickyAdd"><span id="stickyTxt">Aggiungi al carrello</span></button>
   </div>
@@ -446,6 +493,9 @@
         <li><a href="#faq" data-scroll><span data-i18n="footReturns">Resi</span> <span class="tbc-s" data-i18n="tbcShort">[da confermare]</span></a></li>
         <li><a data-wa="consult" target="_blank" rel="noopener" data-i18n="footContact">Contatti · WhatsApp</a></li>
         <li><a href="#routine" data-scroll data-i18n="footQuiz">Trova la tua routine</a></li>
+        <li><a href="/termini-e-condizioni" data-i18n-href="hrefTerms" data-i18n="footTerms">Termini e condizioni di vendita</a></li>
+        <li><a href="/privacy" data-i18n-href="hrefPrivacy" data-i18n="footPrivacy">Privacy Policy</a></li>
+        <li><a href="/cookie-policy" data-i18n-href="hrefCookie" data-i18n="footCookie">Cookie Policy</a></li>
       </ul>
     </div>
     <div class="foot-col">
@@ -464,10 +514,10 @@
 
 <!-- cart drawer -->
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog" aria-modal="true">
   <div class="drawer-head">
     <h2 id="drawerTitle"><span data-i18n="cartTitle">Il tuo carrello</span> <span class="drawer-n" id="drawerN"></span></h2>
-    <button class="icon-btn" id="drawerClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    <button class="icon-btn" id="drawerClose" aria-label="Chiudi" data-i18n-aria="close"><svg><use href="#i-x"/></svg></button>
   </div>
   <div class="ship" id="ship"></div>
   <div class="drawer-body" id="drawerBody" data-lenis-prevent></div>
@@ -475,9 +525,9 @@
 </aside>
 
 <!-- checkout placeholder modal -->
-<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-card">
-    <button class="icon-btn modal-x" id="modalClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    <button class="icon-btn modal-x" id="modalClose" aria-label="Chiudi" data-i18n-aria="close"><svg><use href="#i-x"/></svg></button>
     <svg class="modal-ico"><use href="#i-lock"/></svg>
     <h2 id="modalTitle" data-i18n="coTitle">Checkout Shopify – [in arrivo]</h2>
     <p data-i18n="coText">Qui arriverà il pagamento sicuro di Shopify. Nel frattempo puoi ordinare con un messaggio: ti mandiamo noi il riepilogo con il totale.</p>
@@ -501,9 +551,9 @@
 </div>
 
 <!-- small info modal (reviews placeholder) -->
-<div class="modal" id="infoModal" aria-hidden="true" role="dialog" aria-labelledby="infoTitle">
+<div class="modal" id="infoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
   <div class="modal-card">
-    <button class="icon-btn modal-x" data-closeinfo aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    <button class="icon-btn modal-x" data-closeinfo aria-label="Chiudi" data-i18n-aria="close"><svg><use href="#i-x"/></svg></button>
     <svg class="modal-ico"><use href="#i-chat"/></svg>
     <h2 id="infoTitle" data-i18n="revModalH">Le recensioni si attivano con Shopify</h2>
     <p data-i18n="revModalP">Con un’app recensioni su Shopify le clienti potranno lasciare recensioni verificate dopo l’acquisto. <span class="tbc-s">[da configurare]</span></p>
@@ -513,10 +563,11 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/lenis.min.js"></script>
-<script src="js/motion-kit.js"></script>
-<script src="js/research.js?v=2"></script>
-<script src="js/research-short.js?v=1"></script>
-<script src="js/main.js?v=13"></script>
+<script src="js/lenis.min.js" defer></script>
+<script src="js/motion-kit.js" defer></script>
+<script src="js/research.js?v=2" defer></script>
+<script src="js/research-short.js?v=1" defer></script>
+<script src="js/main.js?v=15" defer></script>
+<script src="js/a11y.js?v=1" defer></script>
 </body>
 </html>

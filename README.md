@@ -55,3 +55,15 @@ Other open points:
 - Reviews: these will come from a Shopify reviews app. No reviews, ratings or counts are invented on the site.
 - The hero women are AI-generated stand-ins. Replace them with real photos of the founders or customers when available.
 - Checkout: this is a placeholder modal until the shop is connected to Shopify.
+
+## Launch changes (Phase 1)
+- **Domain**: canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use `https://kglowstore.it`. If the site goes live on another domain, search-and-replace it in `index.html`, the legal pages, `sitemap.xml` and `robots.txt`.
+- **SEO/sharing**: Italian title + description, Open Graph/Twitter tags with `img/og-kglow.jpg` (1200×630, cropped from hero slide 1), `favicon.ico/.svg`, `apple-touch-icon.png`, `site.webmanifest`, `OnlineStore` JSON-LD (no ratings), hreflang IT/EN (`?lang=en`).
+- **Legal pages** (IT + EN, clean URLs on Vercel): `/termini-e-condizioni`, `/privacy`, `/cookie-policy`, `/en/terms-of-sale`, `/en/privacy`, `/en/cookie-policy`, styled by `css/legal.css`. Owner data are yellow `[… – da inserire]` placeholders; texts are drafts to be checked by a legal adviser. Footer "Assistenza" column links to them (switches with IT/EN).
+- **No cookies/tracking**: only `localStorage` (`kg_cart`, `kg_bundles`, `kg_wish`, `kg_lang`). If analytics are added, add a consent banner first and update the cookie policy.
+- **Performance**: scripts `defer`, first hero image preloaded (with 800w / 1600w variants), General Sans 600 preloaded, width/height on every image (`IMG_WH` in `js/main.js` for rendered ones), product-view images lazy, slider dots pre-rendered (no layout shift). Slides 2–4 and reel videos still load on demand.
+- **Accessibility**: `js/a11y.js` adds focus trap + inert background + focus return for mobile menu, cart, checkout/info modals and reel lightbox; keyboard zoom on the product gallery; quiz focus follows the question; localized alt/aria texts.
+- `.vercelignore` keeps `reference/`, `README.md` and `CLAUDE-PROMPT.md` off the live site.
+
+## Deploy on Vercel
+Import the GitHub repo in Vercel → Framework preset **Other**, Build command **empty** (override, none), Output directory **`.`** (root), Install command empty. `vercel.json` sets cache headers and clean URLs.

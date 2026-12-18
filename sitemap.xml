@@ -1,58 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://kglowstore.it/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/?lang=en"/>
+    <loc>https://kglowstorebyn.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/?lang=en"/>
     <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/?lang=en"/>
+    <loc>https://kglowstorebyn.vercel.app/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/?lang=en"/>
     <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/termini-e-condizioni</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/termini-e-condizioni"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/terms-of-sale"/>
+    <loc>https://kglowstorebyn.vercel.app/termini-e-condizioni</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/termini-e-condizioni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/terms-of-sale"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/en/terms-of-sale</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/termini-e-condizioni"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/terms-of-sale"/>
+    <loc>https://kglowstorebyn.vercel.app/en/terms-of-sale</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/termini-e-condizioni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/terms-of-sale"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/privacy"/>
+    <loc>https://kglowstorebyn.vercel.app/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/privacy"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/privacy"/>
+    <loc>https://kglowstorebyn.vercel.app/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/privacy"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/cookie-policy</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/cookie-policy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/cookie-policy"/>
+    <loc>https://kglowstorebyn.vercel.app/cookie-policy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/cookie-policy"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://kglowstore.it/en/cookie-policy</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstore.it/cookie-policy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstore.it/en/cookie-policy"/>
+    <loc>https://kglowstorebyn.vercel.app/en/cookie-policy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://kglowstorebyn.vercel.app/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kglowstorebyn.vercel.app/en/cookie-policy"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>

@@ -57,7 +57,7 @@ Other open points:
 - Checkout: this is a placeholder modal until the shop is connected to Shopify.
 
 ## Launch changes (Phase 1)
-- **Domain**: canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use `https://kglowstore.it`. If the site goes live on another domain, search-and-replace it in `index.html`, the legal pages, `sitemap.xml` and `robots.txt`.
+- **Domain**: canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use `https://kglowstorebyn.vercel.app`. If the site goes live on another domain, search-and-replace it in `index.html`, the legal pages, `sitemap.xml` and `robots.txt`.
 - **SEO/sharing**: Italian title + description, Open Graph/Twitter tags with `img/og-kglow.jpg` (1200×630, cropped from hero slide 1), `favicon.ico/.svg`, `apple-touch-icon.png`, `site.webmanifest`, `OnlineStore` JSON-LD (no ratings), hreflang IT/EN (`?lang=en`).
 - **Legal pages** (IT + EN, clean URLs on Vercel): `/termini-e-condizioni`, `/privacy`, `/cookie-policy`, `/en/terms-of-sale`, `/en/privacy`, `/en/cookie-policy`, styled by `css/legal.css`. Owner data are yellow `[… – da inserire]` placeholders; texts are drafts to be checked by a legal adviser. Footer "Assistenza" column links to them (switches with IT/EN).
 - **No cookies/tracking**: only `localStorage` (`kg_cart`, `kg_bundles`, `kg_wish`, `kg_lang`). If analytics are added, add a consent banner first and update the cookie policy.

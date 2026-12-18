@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /reference/
 
-Sitemap: https://kglowstore.it/sitemap.xml
+Sitemap: https://kglowstorebyn.vercel.app/sitemap.xml

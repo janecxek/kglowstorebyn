@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KGLOW STOREBYN · La tua skincare coreana</title>
+<meta name="description" content="Skincare coreana selezionata da Nicole & Noemi, con consulenza gratuita e routine personalizzata.">
+<meta name="theme-color" content="#FFF8F5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23F7E3E1'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' font-family='Georgia' fill='%232B1F22'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="js/lenis.css">
+<link rel="stylesheet" href="css/style.css?v=19">
+<script>
+  /* hero image fallback: hero-m.webp (mobile) -> hero.webp -> p-pdrn-balm.webp */
+  window.kgHeroFail = function (img) {
+    var s = img.parentNode.querySelectorAll('source');
+    if (s.length) { for (var i = 0; i < s.length; i++) s[i].parentNode.removeChild(s[i]); return; }
+    if (img.getAttribute('data-fb')) return;
+    img.setAttribute('data-fb', '1'); img.classList.add('is-fallback'); img.src = 'img/p-pdrn-balm.webp';
+  };
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12.2a1 1 0 0 1-1 .8h-9a1 1 0 0 1-1-.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z" fill="var(--heart-fill, none)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H6m5-5-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A7.8 7.8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.3 8.6c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.3 1.6 2.3 2.1.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.4.7c.2.1.3.3.3.5 0 .5-.2 1.1-.6 1.4-.5.4-1.2.6-2 .4-2.4-.6-4.6-2.8-5.2-5.1-.1-.8 0-1.600.2-2.100z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.5A1.5 1.5 0 0 1 19 17H10l-4.5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="4.8" cy="6.5" r="1.4" fill="currentColor"/><circle cx="4.8" cy="12" r="1.4" fill="currentColor"/><circle cx="4.8" cy="17.5" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-care" viewBox="0 0 24 24"><path d="M12 19.5s-6.5-3.8-6.5-8.6A3.6 3.6 0 0 1 12 8.8a3.6 3.6 0 0 1 6.5 2.1c0 4.8-6.5 8.6-6.5 8.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 3.5v2.2M6.2 5.4l1.2 1.4M17.8 5.4l-1.2 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3.5 7h10v9h-10zM13.5 10h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7.5" cy="17.5" r="1.7" fill="var(--bg,#fff)" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17.5" r="1.7" fill="var(--bg,#fff)" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.8v12.4a.8.8 0 0 0 1.2.7l10-6.2a.8.8 0 0 0 0-1.4l-10-6.2a.8.8 0 0 0-1.2.7z" fill="currentColor"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 9h17M12 9v11M12 9c-1.5-3.5-5-4-5-1.6C7 9 12 9 12 9zm0 0c1.5-3.5 5-4 5-1.6C17 9 12 9 12 9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#shop" data-i18n="skip">Vai ai prodotti</a>
+
+<!-- 1 · announcement bar -->
+<div class="announce" role="region" aria-label="Avvisi">
+  <div class="announce-track">
+    <p class="announce-msg is-on" data-i18n="ann2">Spedizione gratuita da 49 € 🚚 <span class="tbc-light">[soglia da confermare]</span></p>
+    <p class="announce-msg" data-i18n="ann1">Consulenza skincare gratuita su WhatsApp 🫧</p>
+  </div>
+</div>
+
+<!-- 2 · header -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+    <a class="logo" href="#top" data-home aria-label="KGLOW STOREBYN, home">
+      <span class="logo-k">KGLOW</span><span class="logo-s">STOREBYN</span>
+    </a>
+    <nav class="nav" aria-label="Principale">
+      <div class="nav-item has-mega">
+        <button class="nav-link" id="shopBtn" aria-expanded="false" aria-controls="mega"><span data-i18n="navShop">Shop</span><svg class="ico-chev"><use href="#i-chev"/></svg></button>
+        <div class="mega" id="mega">
+          <div class="mega-in">
+            <div class="mega-col">
+              <p class="mega-h" data-i18n="megaCat">Per categoria</p>
+              <ul id="megaCats"></ul>
+            </div>
+            <div class="mega-col">
+              <p class="mega-h" data-i18n="megaConcern">Per esigenza</p>
+              <ul id="megaConcerns"></ul>
+            </div>
+            <a class="mega-feature" href="#/p/pdrn-balm" data-product="pdrn-balm">
+              <span class="mega-img"><img src="img/p-pdrn-balm.webp" alt="MEDICUBE PDRN pink collagen multi balm" loading="lazy"></span>
+              <span class="mega-tag" data-i18n="badge_pick">Scelto da noi</span>
+              <span class="mega-name">PDRN pink collagen multi balm</span>
+              <span class="mega-price price" data-price="22"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <a class="nav-link" href="#routine" data-scroll data-i18n="navRoutine">Routine</a>
+      <a class="nav-link" href="#chi-siamo" data-scroll data-i18n="navAbout">Chi siamo</a>
+      <a class="nav-link" href="#contatti" data-scroll data-i18n="navContact">Contatti</a>
+    </nav>
+    <div class="hdr-tools">
+      <div class="lang" role="group" aria-label="Lingua / Language">
+        <button data-lang="it" aria-pressed="true">IT</button><span aria-hidden="true">|</span><button data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="icon-btn" id="searchBtn" aria-label="Cerca" data-i18n-aria="search"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="Carrello" data-i18n-aria="cart"><svg><use href="#i-bag"/></svg><span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+  <!-- search panel -->
+  <div class="search" id="search" hidden>
+    <div class="search-in">
+      <svg class="search-ico"><use href="#i-search"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="Cerca un prodotto, un brand, un'esigenza…" data-i18n-ph="searchPh">
+      <button class="icon-btn" id="searchClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="search-res" id="searchRes"></div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <div class="mmenu-in">
+    <nav class="mmenu-links">
+      <a href="#shop" data-scroll data-i18n="mShop">Shop</a>
+      <a href="#routine" data-scroll data-i18n="mRoutine">Trova la tua routine</a>
+      <a href="#chi-siamo" data-scroll data-i18n="navAbout">Chi siamo</a>
+      <a href="#faq" data-scroll>FAQ</a>
+      <a href="#contatti" data-scroll data-i18n="navContact">Contatti</a>
+    </nav>
+    <div class="mmenu-lang lang" role="group" aria-label="Lingua / Language">
+      <button data-lang="it" aria-pressed="true">Italiano</button><span aria-hidden="true">|</span><button data-lang="en" aria-pressed="false">English</button>
+    </div>
+    <div class="mmenu-cta">
+      <a class="btn btn-berry" href="#shop" data-scroll data-i18n="heroCta">Scopri i prodotti</a>
+      <a class="btn btn-teal" data-wa="consult" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="heroCta2">Consulenza gratuita</span></a>
+      <p class="mmenu-contact">WhatsApp +39 349 111 7104 · <a href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener">@kglowstorebyn</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HOME ============ -->
+<main id="home" class="view">
+
+  <!-- 3 · hero -->
+  <section class="hero" id="top">
+    <div class="hero-media" id="heroMedia">
+      <div class="hero-slides">
+        <picture class="hero-slide is-on" data-i="0">
+          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" srcset="img/hero-woman-m.webp">
+          <img src="img/hero-woman.webp" alt="Donna con pelle luminosa che tiene il balsamo stick Medicube PDRN pink collagen" fetchpriority="high" onerror="kgHeroFail(this)" data-i18n-alt="heroAlt">
+        </picture>
+        <picture class="hero-slide" data-i="1">
+          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-2-m.webp">
+          <img data-src="img/hero-woman-2.webp" alt="" decoding="async">
+        </picture>
+        <picture class="hero-slide" data-i="2">
+          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-3-m.webp">
+          <img data-src="img/hero-woman-3.webp" alt="" decoding="async">
+        </picture>
+        <picture class="hero-slide" data-i="3">
+          <source media="(max-width: 900px), (max-aspect-ratio: 6/5)" data-srcset="img/hero-woman-4-m.webp">
+          <img data-src="img/hero-woman-4.webp" alt="" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-shop">
+        <a class="hero-tag" id="heroTag" href="#/p/pdrn-balm" data-product="pdrn-balm">
+          <span class="hero-tag-img"><img id="heroTagImg" src="img/p-pdrn-balm.webp" alt="" loading="lazy"></span>
+          <span class="hero-tag-txt"><span class="hero-tag-b" id="heroTagB">In foto · MEDICUBE</span><span class="hero-tag-n" id="heroTagN">PDRN pink collagen multi balm</span></span>
+          <span class="hero-tag-p price" id="heroTagP">22,00 €</span>
+          <svg class="hero-tag-a"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="hero-ctrl" id="heroCtrl"><div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide"></div><div class="hero-prog"><i id="heroProg"></i></div></div>
+      </div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker" data-i18n="kicker">La tua skincare coreana 🫧</p>
+        <h1 class="hero-h" data-i18n="heroH"><span class="ln"><span>La skincare</span></span> <span class="ln"><span>coreana, <em>scelta</em></span></span> <span class="ln"><span>per la tua pelle.</span></span></h1>
+        <p class="hero-sub" data-i18n="heroSub">Prodotti originali selezionati da Nicole &amp; Noemi, con consulenza gratuita e una routine su misura per te.</p>
+        <div class="hero-cta">
+          <a class="btn btn-berry btn-lg btn-glow" href="#shop" data-scroll><span data-i18n="heroCta">Scopri i prodotti</span><svg class="btn-arr"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-teal btn-lg" data-wa="consult" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="heroCta2">Consulenza gratuita</span></a>
+        </div>
+        <ul class="hero-trust">
+          <li><svg><use href="#i-chat"/></svg><span data-i18n="trust1">Consulenza gratuita</span></li>
+          <li><svg><use href="#i-steps"/></svg><span data-i18n="trust2">Routine personalizzata</span></li>
+          <li><svg><use href="#i-care"/></svg><span data-i18n="trust3">Ti seguiamo dopo l'acquisto</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3b · why KGlow -->
+  <section class="whyk wrap" id="perche">
+    <div class="sec-head" data-appear="up" data-dist="24">
+      <h2 class="h2" data-i18n="whykH">Perché scegliere KGlow</h2>
+      <p class="sec-sub" data-i18n="whykSub">Una piccola boutique di skincare coreana, con due persone vere dietro.</p>
+    </div>
+    <div class="whyk-grid" id="whykGrid" data-stagger="0.08"></div>
+    <div class="brands" data-appear="up" data-dist="16">
+      <span class="brands-l" data-i18n="brandsL">I brand che trovi da noi</span>
+      <ul class="brands-list"><li class="b-medicube">medicube</li><li class="b-althea">Dr. Althea</li><li class="b-boj">Beauty of Joseon</li><li class="b-cosrx">COSRX</li><li class="b-arencia">Arencia</li></ul>
+    </div>
+  </section>
+
+  <!-- 4 · shop by concern -->
+  <section class="concerns wrap" id="esigenze">
+    <div class="sec-head" data-appear="up" data-dist="24">
+      <h2 class="h2" data-i18n="concH">Cosa vuoi migliorare?</h2>
+      <p class="sec-sub" data-i18n="concSub">Parti dal problema della tua pelle: ti mostriamo solo i prodotti giusti.</p>
+    </div>
+    <div class="conc-row" id="concRow" data-stagger="0.08"></div>
+  </section>
+
+  <!-- 5 · product grid -->
+  <section class="shop wrap" id="shop">
+    <div class="shop-head">
+      <div>
+        <h2 class="h2" data-i18n="shopH">La nostra selezione</h2>
+        <p class="sec-sub"><span id="shopCount"></span></p>
+      </div>
+      <label class="sort">
+        <span data-i18n="sortLabel">Ordina</span>
+        <select id="sortSel">
+          <option value="feat" data-i18n="sortFeat">In evidenza</option>
+          <option value="asc" data-i18n="sortAsc">Prezzo crescente</option>
+          <option value="desc" data-i18n="sortDesc">Prezzo decrescente</option>
+          <option value="az" data-i18n="sortAz">Nome A–Z</option>
+        </select>
+        <svg><use href="#i-chev"/></svg>
+      </label>
+    </div>
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtri"></div>
+    <div class="grid" id="grid"></div>
+    <div class="grid-empty" id="gridEmpty" hidden>
+      <p data-i18n="emptyGrid">Nessun prodotto con questi filtri.</p>
+      <button class="btn btn-ghost" id="resetFilters" data-i18n="resetFilters">Mostra tutti</button>
+    </div>
+  </section>
+
+  <!-- 6 · signature: routine quiz -->
+  <section class="quiz-sec wrap" id="routine">
+    <div class="quiz">
+      <div class="quiz-intro">
+        <p class="pill-label"><span class="dot"></span><span data-i18n="quizPill">Consulenza in 3 domande</span></p>
+        <h2 class="h2 quiz-h" data-i18n="quizH">Trova la tua routine in 30 secondi</h2>
+        <p class="quiz-p" data-i18n="quizP">Rispondi a tre domande: ti proponiamo una routine con i nostri prodotti, nell'ordine in cui usarli.</p>
+        <ol class="quiz-prog" id="quizProg" aria-hidden="true"><li></li><li></li><li></li></ol>
+        <p class="quiz-note" data-i18n="quizNote">Consiglio indicativo – per una consulenza su misura scrivici.</p>
+      </div>
+      <div class="quiz-card" id="quizCard" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 7 · routine story: 5 steps, price revealed at the end -->
+  <section class="rs" id="valore">
+    <div class="rs-intro wrap" data-appear="up" data-dist="24">
+      <h2 class="h2 rs-title" data-i18n="rsH">Il tuo rituale serale in 4 gesti</h2>
+      <p class="rs-sub" data-i18n="rsSub">Pochi minuti solo per te. Ecco cosa fa ogni passaggio – e come ti farà sentire.</p>
+    </div>
+    <div class="rs-story wrap">
+      <div class="rs-media" id="rsMedia" aria-hidden="true"></div>
+      <div class="rs-steps" id="rsSteps"></div>
+    </div>
+    <div class="wrap"><div class="rs-reveal" id="rsReveal"></div></div>
+  </section>
+
+  <!-- 8 · about -->
+  <section class="about wrap" id="chi-siamo">
+    <div class="about-txt">
+      <h2 class="h2" data-appear="up" data-dist="24" data-i18n="aboutH">Nicole &amp; Noemi</h2>
+      <p class="about-lead" data-appear="up" data-dist="24" data-delay="0.08" data-i18n="aboutLead">Siamo Nicole e Noemi: scegliamo una per una i prodotti di skincare coreana che trovi qui.</p>
+      <p class="about-p" data-appear="up" data-dist="24" data-delay="0.12" data-i18n="aboutP">KGLOWSTOREBYN è un'attività dedicata alla vendita e alla presentazione di cosmetici e prodotti di bellezza, con particolare attenzione alla skincare coreana.</p>
+      <div class="story-slot" data-appear="up" data-dist="16"><span class="story-slot-k" data-i18n="slotK">La nostra storia</span><p data-i18n="slotP">[La vostra storia: come è nata KGlow – 3-4 frasi da Nicole &amp; Noemi]</p></div>
+      <ul class="about-list" data-stagger="0.08">
+        <li data-appear="up" data-dist="16"><svg><use href="#i-chat"/></svg><span data-i18n="about1">Consulenza gratuita su WhatsApp, prima di comprare.</span></li>
+        <li data-appear="up" data-dist="16"><svg><use href="#i-steps"/></svg><span data-i18n="about2">Una routine personalizzata per la tua pelle.</span></li>
+        <li data-appear="up" data-dist="16"><svg><use href="#i-care"/></svg><span data-i18n="about3">Ti seguiamo anche dopo l'acquisto.</span></li>
+      </ul>
+      <div class="about-handles" data-appear="up" data-dist="16">
+        <a href="https://www.instagram.com/nicoletraniello_/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span><b>Nicole</b> @nicoletraniello_</span></a>
+        <a href="https://www.instagram.com/_noemi_traniello_/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span><b>Noemi</b> @_noemi_traniello_</span></a>
+      </div>
+    </div>
+    <div class="reels" id="reels">
+      <div class="reels-head" data-appear="up" data-dist="20">
+        <h3 class="reels-h" data-i18n="reelsH">Guarda come le usiamo</h3>
+        <p class="reels-sub" data-i18n="reelsSub">I nostri reel, con l'audio. Tocca per guardarli qui.</p>
+      </div>
+      <div class="reel-row" id="reelRow" data-stagger="0.08"></div>
+    </div>
+  </section>
+
+  <!-- 9 · customers (real UGC) -->
+  <section class="ugc" id="clienti">
+    <div class="wrap ugc-head" data-appear="up" data-dist="24">
+      <div>
+        <h2 class="h2" data-i18n="ugcH">Le nostre clienti</h2>
+        <p class="sec-sub" data-i18n="ugcSub">Le vostre storie con KGlow, così come ce le avete mandate.</p>
+        <p class="ugc-tag" data-i18n="ugcTag">Hai provato i nostri prodotti? Taggaci <a href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener">@kglowstorebyn</a>: le vostre storie finiscono qui.</p>
+      </div>
+      <a class="link-arrow" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span data-i18n="ugcLink">Tutte le storie in evidenza su Instagram</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="ugc-row" data-lenis-prevent-wheel>
+      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-haul.webp" alt="Storia di una cliente con i prodotti e la borsa KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.08" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-face.webp" alt="Storia di una cliente: Prodotti top" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.14" data-appear="up" data-dist="30" data-delay="0.16" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-bag.webp" alt="Storia di una cliente con la borsa KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a class="story" style="--cut:.1" data-appear="up" data-dist="30" data-delay="0.24" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><img src="img/ugc-plants.webp" alt="Storia di una cliente con i prodotti KGlow" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 10 · instagram -->
+  <section class="insta wrap" id="instagram">
+    <div class="insta-head" data-appear="up" data-dist="24">
+      <h2 class="h2" data-i18n="igH">Dal nostro Instagram</h2>
+      <a class="btn btn-ghost" href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span data-i18n="igCta">Seguici @kglowstorebyn</span></a>
+    </div>
+    <div class="insta-grid" data-stagger="0.06">
+      <a href="https://www.instagram.com/p/DYzB_X9sVLS/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-pink.webp" alt="Medicube Collagen night wrapping mask" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzB0VNsG_3/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-foam.webp" alt="Medicube Zero foam cleanser" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzBQQ0MayY/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-arencia.webp" alt="Arencia" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzBpJts6NI/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-orange.webp" alt="Medicube" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzEGhYMeI4/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-cosrx2.webp" alt="COSRX" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+      <a href="https://www.instagram.com/p/DYzCxpdswy3/" target="_blank" rel="noopener" data-appear="up" data-dist="20" aria-label="Instagram post"><img src="img/ig-hand-roundlab.webp" alt="Round Lab" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 11 · FAQ -->
+  <section class="faq wrap" id="faq">
+    <div class="faq-side" data-appear="up" data-dist="24">
+      <h2 class="h2" data-i18n="faqH">Domande frequenti</h2>
+      <p class="sec-sub" data-i18n="faqSub">Non trovi la risposta? Scrivici, ti rispondiamo noi.</p>
+      <a class="link-arrow" data-wa="faq" target="_blank" rel="noopener"><span data-i18n="faqLink">Chiedi su WhatsApp</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </section>
+
+  <!-- 12 · final CTA -->
+  <section class="final wrap" id="contatti">
+    <div class="final-in" data-appear="up" data-dist="30">
+      <svg class="final-ico"><use href="#i-gift"/></svg>
+      <h2 class="h2 final-h" data-i18n="finalH">Non sai da dove iniziare? Scrivici, la consulenza è gratuita.</h2>
+      <a class="btn btn-teal-solid btn-lg" data-wa="final" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="finalCta">Scrivici su WhatsApp</span></a>
+      <p class="final-meta">WhatsApp +39 349 111 7104 · <a href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener">Instagram @kglowstorebyn</a></p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PRODUCT TEMPLATE ============ -->
+<main id="product" class="view" hidden>
+  <div class="pdp wrap">
+    <nav class="crumbs" aria-label="Breadcrumb" id="crumbs"></nav>
+    <div class="pdp-main">
+      <div class="gallery">
+        <div class="g-main" id="gMain"><img id="gMainImg" src="img/p-pdrn-balm.webp" alt=""></div>
+        <div class="g-thumbs" id="gThumbs"></div>
+      </div>
+      <section class="fv" id="pdpFv"></section>
+      <div class="pdp-info" id="pdpInfo">
+        <p class="pdp-brand" id="pdpBrand"></p>
+        <h1 class="pdp-name" id="pdpName"></h1>
+        <p class="pdp-tag" id="pdpTag"></p>
+        <p class="pdp-price price" id="pdpPrice"></p>
+        <div class="pdp-rate" id="pdpRate"></div>
+        <div class="pdp-ship" id="pdpShip"></div>
+        <ul class="pdp-chips" id="pdpChips"></ul>
+        <div class="pdp-short" id="pdpShort"></div>
+        <div class="proof">
+          <a class="proof-l" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="avs"><span class="av av1"><img src="img/ugc-face.webp" alt=""></span><span class="av av2"><img src="img/ugc-bag.webp" alt=""></span><span class="av av3"><img src="img/ugc-haul.webp" alt=""></span></span><span data-i18n="proofTxt">Le nostre clienti con KGlow 💙</span></a>
+          <a class="proof-chip" data-wa="consult" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-i18n="proofChip">Consulenza gratuita con Nicole &amp; Noemi</span></a>
+        </div>
+        <div class="pdp-buy">
+          <div class="qty" id="pdpQty">
+            <button data-q="-1" aria-label="-"><svg><use href="#i-minus"/></svg></button>
+            <output id="pdpQtyN">1</output>
+            <button data-q="1" aria-label="+"><svg><use href="#i-plus"/></svg></button>
+          </div>
+          <button class="btn btn-berry btn-xl btn-glow" id="pdpAdd"><svg><use href="#i-bag"/></svg><span data-i18n="addToCart">Aggiungi al carrello</span></button>
+        </div>
+        <a class="btn btn-outline btn-lg btn-block" id="pdpWa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="orderWa">Ordina su WhatsApp</span></a>
+        <ul class="risk">
+          <li><svg><use href="#i-gift"/></svg><span data-i18n="risk2">Ogni ordine nella shopper KGlow 🎁 <span class="tbc-s">[da confermare]</span></span></li>
+          <li><svg><use href="#i-care"/></svg><span data-i18n="risk3">Ti seguiamo anche dopo l’acquisto</span></li>
+        </ul>
+        <div class="pdp-pay" id="pdpPay"></div>
+      </div>
+      <section class="pdp-why" id="pdpWhy"></section>
+      <div class="pdp-more">
+        <dl class="facts" id="pdpFacts"></dl>
+        <div class="fit" id="pdpFit"></div>
+        <div class="acc" id="pdpAcc"></div>
+      </div>
+      <section class="pfaq" id="pdpFaq"></section>
+    </div>
+
+    <section class="bundle" id="bundle"></section>
+
+    <section class="reviews" id="reviews">
+      <div class="rev-head">
+        <h2 class="h2" data-i18n="revH">Cosa dicono le clienti</h2>
+        <p class="sec-sub" data-i18n="revSub">Storie vere dal nostro Instagram, così come ce le avete mandate.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-stories">
+          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-face.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Prodotti top 💙”</span></a>
+          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.1"><img src="img/ugc-haul.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span><span class="rev-cap">“Tutti qui ❤️”</span></a>
+          <a class="rev-story" href="https://www.instagram.com/stories/highlights/17956874811119792/" target="_blank" rel="noopener"><span class="story" style="--cut:.14"><img src="img/ugc-bag.webp" alt="" loading="lazy"><svg class="ig-corner"><use href="#i-ig"/></svg></span></a>
+        </div>
+        <div class="rev-widget">
+          <p class="rev-w-k" data-i18n="revW">Recensioni</p>
+          <p class="rev-empty" data-i18n="revEmpty">Ancora nessuna recensione per questo prodotto</p>
+          <p class="rev-empty-p" data-i18n="revEmptyP">Hai provato questo prodotto? Raccontaci com’è andata.</p>
+          <button class="btn btn-ghost" data-review><svg><use href="#i-chat"/></svg><span data-i18n="revBtn">Scrivi la prima recensione</span></button>
+          <p class="rev-tbc tbc-s" data-i18n="revTbc">[le recensioni verificate arriveranno con l’app recensioni di Shopify]</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="r3" id="pdpR3"></section>
+
+    <section class="ask" id="pdpAsk">
+      <span class="ask-img"><img src="img/poster-routine.webp" alt="" loading="lazy"></span>
+      <div class="ask-txt">
+        <h2 class="ask-h" data-i18n="askH">Hai dubbi? Scrivici, ti rispondiamo noi</h2>
+        <p data-i18n="askP">Nicole &amp; Noemi rispondono di persona su WhatsApp, prima e dopo l’acquisto.</p>
+      </div>
+      <a class="btn btn-teal-solid btn-lg" id="askWa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="askBtn">Scrivici su WhatsApp</span></a>
+    </section>
+
+    <section class="related">
+      <h2 class="h2" data-i18n="relH">Ti potrebbe piacere</h2>
+      <div class="grid grid-4" id="related"></div>
+    </section>
+    <p class="pdp-src" data-i18n="pdpSrc">Informazioni basate sulle schede ufficiali del brand e dei rivenditori.</p>
+  </div>
+  <div class="sticky-atc" id="stickyAtc">
+    <img id="stickyImg" src="img/p-pdrn-balm.webp" alt="">
+    <div class="sticky-p"><b class="price" id="stickyPrice">22,00 €</b><small id="stickyRate"></small></div>
+    <button class="btn btn-berry" id="stickyAdd"><span id="stickyTxt">Aggiungi al carrello</span></button>
+  </div>
+</main>
+
+<!-- footer -->
+<footer class="foot">
+  <div class="foot-in wrap">
+    <div class="foot-brand">
+      <a class="logo logo-light" href="#top" data-home><span class="logo-k">KGLOW</span><span class="logo-s">STOREBYN</span></a>
+      <p data-i18n="footTag">La tua skincare coreana 🫧</p>
+      <a class="foot-ig" href="https://www.instagram.com/kglowstorebyn/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@kglowstorebyn</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">Shop</p>
+      <ul id="footShop"></ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="footHelp">Assistenza</p>
+      <ul>
+        <li><a href="#faq" data-scroll><span data-i18n="footShip">Spedizioni</span> <span class="tbc-s" data-i18n="tbcShort">[da confermare]</span></a></li>
+        <li><a href="#faq" data-scroll><span data-i18n="footReturns">Resi</span> <span class="tbc-s" data-i18n="tbcShort">[da confermare]</span></a></li>
+        <li><a data-wa="consult" target="_blank" rel="noopener" data-i18n="footContact">Contatti · WhatsApp</a></li>
+        <li><a href="#routine" data-scroll data-i18n="footQuiz">Trova la tua routine</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="footPay">Pagamenti</p>
+      <div class="pay">
+        <span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span><span>Scalapay</span>
+      </div>
+      <p class="foot-small" data-i18n="footPayNote">[Metodi di pagamento da confermare]</p>
+    </div>
+  </div>
+  <div class="foot-bot wrap">
+    <p>© 2026 KGLOWSTOREBYN · <span data-i18n="vat">P. IVA [da confermare]</span></p>
+    <p data-i18n="footMade">Consulenza gratuita · Ti seguiamo anche dopo l'acquisto</p>
+  </div>
+</footer>
+
+<!-- cart drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
+  <div class="drawer-head">
+    <h2 id="drawerTitle"><span data-i18n="cartTitle">Il tuo carrello</span> <span class="drawer-n" id="drawerN"></span></h2>
+    <button class="icon-btn" id="drawerClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+  </div>
+  <div class="ship" id="ship"></div>
+  <div class="drawer-body" id="drawerBody" data-lenis-prevent></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<!-- checkout placeholder modal -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="icon-btn modal-x" id="modalClose" aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    <svg class="modal-ico"><use href="#i-lock"/></svg>
+    <h2 id="modalTitle" data-i18n="coTitle">Checkout Shopify – [in arrivo]</h2>
+    <p data-i18n="coText">Qui arriverà il pagamento sicuro di Shopify. Nel frattempo puoi ordinare con un messaggio: ti mandiamo noi il riepilogo con il totale.</p>
+    <a class="btn btn-berry btn-lg btn-block" id="modalWa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i18n="orderWa">Ordina su WhatsApp</span></a>
+    <button class="btn btn-ghost btn-block" id="modalBack" data-i18n="coBack">Torna al carrello</button>
+  </div>
+</div>
+
+<!-- reel lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Video">
+  <div class="lb-in">
+    <button class="lb-x" id="lbClose" aria-label="Chiudi" data-i18n-aria="close"><svg><use href="#i-x"/></svg></button>
+    <div class="lb-frame">
+      <video id="lbVideo" preload="none" playsinline controls></video>
+      <div class="lb-end" id="lbEnd" hidden></div>
+      <div class="lb-ph" id="lbPh" hidden></div>
+      <div class="lb-fail" id="lbFail" hidden><svg><use href="#i-play"/></svg><p data-i18n="lbFail">Video non disponibile al momento</p></div>
+    </div>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+</div>
+
+<!-- small info modal (reviews placeholder) -->
+<div class="modal" id="infoModal" aria-hidden="true" role="dialog" aria-labelledby="infoTitle">
+  <div class="modal-card">
+    <button class="icon-btn modal-x" data-closeinfo aria-label="Chiudi"><svg><use href="#i-x"/></svg></button>
+    <svg class="modal-ico"><use href="#i-chat"/></svg>
+    <h2 id="infoTitle" data-i18n="revModalH">Le recensioni si attivano con Shopify</h2>
+    <p data-i18n="revModalP">Con un’app recensioni su Shopify le clienti potranno lasciare recensioni verificate dopo l’acquisto. <span class="tbc-s">[da configurare]</span></p>
+    <button class="btn btn-ghost btn-block" data-closeinfo data-i18n="ok">Ho capito</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/lenis.min.js"></script>
+<script src="js/motion-kit.js"></script>
+<script src="js/research.js?v=2"></script>
+<script src="js/research-short.js?v=1"></script>
+<script src="js/main.js?v=13"></script>
+</body>
+</html>
